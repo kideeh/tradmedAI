@@ -1,0 +1,379 @@
+{
+  "Common Cold": {
+    "keywords": ["sneezing", "runny nose", "sore throat", "cough", "blocked nose"],
+    "herbs": {
+      "English": ["Ginger", "Lemon", "Honey"],
+      "Kiswahili": ["Tangawizi", "Ndimu", "Asali"],
+      "Kalenjin": ["Kipkurui", "Lemon", "Asali"],
+      "Kikuyu": ["Muthigira", "Ndimu", "Asali"],
+      "Kisii": ["Entangawizi", "Ndimu", "Asali"],
+      "Luo": ["Ododo tangawizi", "Ndimu", "Asali"]
+    },
+    "actions": ["Drink warm herbal tea", "Rest well", "Stay hydrated"],
+    "safety": "If fever persists for more than 3 days, see a doctor."
+  },
+
+  "Acid Reflux": {
+    "keywords": ["acid reflux", "heartburn", "burning chest", "sour taste"],
+    "herbs": {
+      "English": ["Ginger", "Chamomile", "Aloe vera"],
+      "Kiswahili": ["Tangawizi", "Chamomile", "Mshubiri"],
+      "Kalenjin": ["Kipkurui", "Chamomile", "Aloe vera"],
+      "Kikuyu": ["Muthigira", "Chamomile", "Mshubiri"],
+      "Kisii": ["Entangawizi", "Chamomile", "Aloe vera"],
+      "Luo": ["Ododo tangawizi", "Chamomile", "Aloe vera"]
+    },
+    "actions": ["Avoid spicy food", "Drink ginger tea", "Sleep with upper body elevated"],
+    "safety": "If vomiting blood or severe pain occurs, seek medical attention."
+  },
+
+  "Malaria": {
+    "keywords": ["fever", "chills", "sweating", "joint pain", "headache"],
+    "herbs": {
+      "English": ["Neem", "Artemisia", "Lemongrass"],
+      "Kiswahili": ["Mwarobaini", "Artemisia", "Lemongrass"],
+      "Kalenjin": ["Soget", "Artemisia", "Lemongrass"],
+      "Kikuyu": ["Mwarobaini", "Artemisia", "Muti wa fever"],
+      "Kisii": ["Mwarubaini", "Artemisia", "Lemongrass"],
+      "Luo": ["Mwarobaini", "Artemisia", "Ododo lemongrass"]
+    },
+    "actions": ["Boil neem leaves for tea", "Rest and drink fluids", "Sleep under mosquito net"],
+    "safety": "If high fever persists, seek hospital treatment."
+  },
+
+  "Ulcers": {
+    "keywords": ["stomach pain", "bloating", "burning stomach", "nausea"],
+    "herbs": {
+      "English": ["Aloe vera", "Banana", "Ginger"],
+      "Kiswahili": ["Mshubiri", "Ndizi", "Tangawizi"],
+      "Kalenjin": ["Aloe vera", "Ndizi", "Tangawizi"],
+      "Kikuyu": ["Mshubiri", "Ndizi", "Tangawizi"],
+      "Kisii": ["Mshubiri", "Ndizi", "Entangawizi"],
+      "Luo": ["Aloe vera", "Ndizi", "Ododo tangawizi"]
+    },
+    "actions": ["Avoid acidic foods", "Eat small frequent meals", "Drink aloe vera juice"],
+    "safety": "Seek medical advice if pain becomes severe or stool turns black."
+  },
+
+  "Diabetes": {
+    "keywords": ["frequent urination", "thirst", "tiredness", "blurred vision"],
+    "herbs": {
+      "English": ["Moringa", "Bitter gourd", "Cinnamon"],
+      "Kiswahili": ["Mlonge", "Karela", "Mdalasini"],
+      "Kalenjin": ["Moringa", "Karela", "Mdalasini"],
+      "Kikuyu": ["Moringa", "Karela", "Muthala wa mdalasini"],
+      "Kisii": ["Moringa", "Karela", "Mdalasini"],
+      "Luo": ["Moringa", "Karela", "Mdalasini"]
+    },
+    "actions": ["Exercise regularly", "Avoid sugary foods", "Take moringa tea daily"],
+    "safety": "Monitor blood sugar regularly and seek medical advice."
+  },
+
+  "High Blood Pressure": {
+    "keywords": ["headache", "dizziness", "nosebleed", "blurred vision"],
+    "herbs": {
+      "English": ["Garlic", "Lemon", "Celery"],
+      "Kiswahili": ["Kitunguu saumu", "Ndimu", "Celery"],
+      "Kalenjin": ["Kitunguu saumu", "Ndimu", "Celery"],
+      "Kikuyu": ["Kitunguu saumu", "Ndimu", "Celery"],
+      "Kisii": ["Kitunguu saumu", "Ndimu", "Celery"],
+      "Luo": ["Ododo saumu", "Ndimu", "Celery"]
+    },
+    "actions": ["Reduce salt intake", "Exercise daily", "Drink garlic water"],
+    "safety": "Consult a doctor for medication if symptoms persist."
+  },
+
+  "Asthma": {
+    "keywords": ["wheezing", "difficulty breathing", "chest tightness", "shortness of breath"],
+    "herbs": {
+      "English": ["Ginger", "Honey", "Peppermint"],
+      "Kiswahili": ["Tangawizi", "Asali", "Mint"],
+      "Kalenjin": ["Tangawizi", "Asali", "Mint"],
+      "Kikuyu": ["Muthigira", "Asali", "Mint"],
+      "Kisii": ["Entangawizi", "Asali", "Mint"],
+      "Luo": ["Ododo tangawizi", "Asali", "Mint"]
+    },
+    "actions": ["Inhale steam with peppermint", "Avoid smoke and dust", "Use ginger tea regularly"],
+    "safety": "Seek medical attention for severe attacks."
+  },
+
+  "Stress": {
+    "keywords": ["anxiety", "worry", "nervous", "tension", "pressure"],
+    "herbs": {
+      "English": ["Lemon balm", "Lavender", "Chamomile"],
+      "Kiswahili": ["Lemongrass", "Lavender", "Chamomile"],
+      "Kalenjin": ["Lemongrass", "Lavender", "Chamomile"],
+      "Kikuyu": ["Lemongrass", "Lavender", "Chamomile"],
+      "Kisii": ["Lemongrass", "Lavender", "Chamomile"],
+      "Luo": ["Ododo lemongrass", "Lavender", "Chamomile"]
+    },
+    "actions": ["Drink chamomile tea", "Rest and meditate", "Listen to calm music"],
+    "safety": "Seek counseling if anxiety becomes uncontrollable."
+  },
+
+  "Insomnia": {
+    "keywords": ["can't sleep", "lack of sleep", "restless night", "sleeplessness"],
+    "herbs": {
+      "English": ["Valerian root", "Lavender", "Chamomile"],
+      "Kiswahili": ["Valerian", "Lavender", "Chamomile"],
+      "Kalenjin": ["Valerian", "Lavender", "Chamomile"],
+      "Kikuyu": ["Valerian", "Lavender", "Chamomile"],
+      "Kisii": ["Valerian", "Lavender", "Chamomile"],
+      "Luo": ["Valerian", "Lavender", "Chamomile"]
+    },
+    "actions": ["Avoid caffeine", "Drink chamomile tea", "Keep a regular sleep schedule"],
+    "safety": "Consult a doctor if sleeplessness lasts over two weeks."
+  },
+
+  "Depression": {
+    "keywords": ["sadness", "hopelessness", "fatigue", "no motivation"],
+    "herbs": {
+      "English": ["St. John's Wort", "Rhodiola", "Chamomile"],
+      "Kiswahili": ["St. John's Wort", "Rhodiola", "Chamomile"],
+      "Kalenjin": ["St. John's Wort", "Rhodiola", "Chamomile"],
+      "Kikuyu": ["St. John's Wort", "Rhodiola", "Chamomile"],
+      "Kisii": ["St. John's Wort", "Rhodiola", "Chamomile"],
+      "Luo": ["St. John's Wort", "Rhodiola", "Chamomile"]
+    },
+    "actions": ["Exercise daily", "Seek social support", "Use chamomile tea"],
+    "safety": "Consult a therapist or doctor if symptoms persist."
+  },
+
+  "Flu": {
+    "keywords": ["fever", "runny nose", "cough", "body ache"],
+    "herbs": {
+      "English": ["Ginger", "Lemon", "Honey"],
+      "Kiswahili": ["Tangawizi", "Ndimu", "Asali"],
+      "Kalenjin": ["Tangawizi", "Ndimu", "Asali"],
+      "Kikuyu": ["Muthigira", "Ndimu", "Asali"],
+      "Kisii": ["Entangawizi", "Ndimu", "Asali"],
+      "Luo": ["Ododo tangawizi", "Ndimu", "Asali"]
+    },
+    "actions": ["Drink warm fluids", "Rest", "Stay hydrated"],
+    "safety": "If symptoms worsen, seek medical attention."
+  },
+
+  "Typhoid": {
+    "keywords": ["abdominal pain", "fever", "headache", "loss of appetite", "weakness"],
+    "herbs": {
+      "English": ["Neem", "Garlic", "Clove"],
+      "Kiswahili": ["Mwarobaini", "Kitunguu saumu", "Karafuu"],
+      "Kalenjin": ["Soget", "Kitunguu saumu", "Clove"],
+      "Kikuyu": ["Mwarobaini", "Kitunguu saumu", "Karafuu"],
+      "Kisii": ["Mwarubaini", "Kitunguu saumu", "Clove"],
+      "Luo": ["Mwarobaini", "Kitunguu saumu", "Clove"]
+    },
+    "actions": ["Boil neem leaves", "Take garlic tea", "Maintain hygiene"],
+    "safety": "Seek hospital care if high fever persists."
+  },
+
+  "Arthritis": {
+    "keywords": ["joint pain", "stiffness", "swelling", "difficulty walking"],
+    "herbs": {
+      "English": ["Turmeric", "Ginger", "Boswellia"],
+      "Kiswahili": ["Manjano", "Tangawizi", "Boswellia"],
+      "Kalenjin": ["Turmeric", "Tangawizi", "Boswellia"],
+      "Kikuyu": ["Manjano", "Muthigira", "Boswellia"],
+      "Kisii": ["Manjano", "Entangawizi", "Boswellia"],
+      "Luo": ["Ododo manjano", "Tangawizi", "Boswellia"]
+    },
+    "actions": ["Massage with warm herbal oil", "Drink turmeric tea", "Do light stretching"],
+    "safety": "Consult doctor for chronic joint swelling."
+  },
+
+  "Anemia": {
+    "keywords": ["tiredness", "weakness", "pale skin", "dizziness"],
+    "herbs": {
+      "English": ["Moringa", "Beetroot", "Spinach"],
+      "Kiswahili": ["Mlonge", "Beetroot", "Mchicha"],
+      "Kalenjin": ["Moringa", "Beetroot", "Spinach"],
+      "Kikuyu": ["Moringa", "Beetroot", "Mchicha"],
+      "Kisii": ["Moringa", "Beetroot", "Mchicha"],
+      "Luo": ["Moringa", "Beetroot", "Mchicha"]
+    },
+    "actions": ["Eat iron-rich foods", "Drink moringa juice", "Include green vegetables daily"],
+    "safety": "Seek hospital if persistent fatigue or fainting."
+  },
+
+  "Diarrhea": {
+    "keywords": ["loose stool", "stomach cramps", "dehydration"],
+    "herbs": {
+      "English": ["Guava leaves", "Ginger", "Banana"],
+      "Kiswahili": ["Majani ya Mpera", "Tangawizi", "Ndizi"],
+      "Kalenjin": ["Guava leaves", "Tangawizi", "Banana"],
+      "Kikuyu": ["Majani ya Mpera", "Muthigira", "Ndizi"],
+      "Kisii": ["Majani ya Mpera", "Entangawizi", "Ndizi"],
+      "Luo": ["Majani ya Mpera", "Tangawizi", "Ndizi"]
+    },
+    "actions": ["Drink guava leaf tea", "Stay hydrated", "Eat soft foods like banana"],
+    "safety": "If diarrhea lasts more than 2 days, seek treatment."
+  },
+
+  "Pneumonia": {
+    "keywords": ["chest pain", "fever", "difficulty breathing", "cough with phlegm"],
+    "herbs": {
+      "English": ["Ginger", "Garlic", "Eucalyptus"],
+      "Kiswahili": ["Tangawizi", "Kitunguu saumu", "Eucalyptus"],
+      "Kalenjin": ["Tangawizi", "Kitunguu saumu", "Eucalyptus"],
+      "Kikuyu": ["Muthigira", "Kitunguu saumu", "Eucalyptus"],
+      "Kisii": ["Entangawizi", "Kitunguu saumu", "Eucalyptus"],
+      "Luo": ["Ododo tangawizi", "Kitunguu saumu", "Eucalyptus"]
+    },
+    "actions": ["Inhale eucalyptus steam", "Drink ginger tea", "Keep chest warm"],
+    "safety": "Seek hospital care immediately if breathing difficulty increases."
+  },
+
+  "Skin Rash": {
+    "keywords": ["itching", "redness", "skin irritation"],
+    "herbs": {
+      "English": ["Aloe vera", "Neem", "Turmeric"],
+      "Kiswahili": ["Mshubiri", "Mwarobaini", "Manjano"],
+      "Kalenjin": ["Aloe vera", "Mwarobaini", "Turmeric"],
+      "Kikuyu": ["Mshubiri", "Mwarobaini", "Manjano"],
+      "Kisii": ["Mshubiri", "Mwarubaini", "Manjano"],
+      "Luo": ["Aloe vera", "Mwarobaini", "Manjano"]
+    },
+    "actions": ["Apply aloe vera gel", "Bathe with neem leaf water", "Keep skin clean"],
+    "safety": "Seek medical help if rash spreads rapidly."
+  },
+
+  "Toothache": {
+    "keywords": ["tooth pain", "swollen gums", "bad breath"],
+    "herbs": {
+      "English": ["Clove", "Salt water", "Guava leaves"],
+      "Kiswahili": ["Karafuu", "Maji ya chumvi", "Majani ya Mpera"],
+      "Kalenjin": ["Clove", "Maji ya chumvi", "Guava leaves"],
+      "Kikuyu": ["Karafuu", "Maji ya chumvi", "Majani ya Mpera"],
+      "Kisii": ["Clove", "Maji ya chumvi", "Majani ya Mpera"],
+      "Luo": ["Clove", "Maji ya chumvi", "Majani ya Mpera"]
+    },
+    "actions": ["Chew clove", "Rinse mouth with salt water", "Apply guava leaf paste"],
+    "safety": "Visit dentist if pain persists."
+  },
+
+  "Back Pain": {
+    "keywords": ["back pain", "spinal pain", "stiff back"],
+    "herbs": {
+      "English": ["Turmeric", "Ginger", "Lemongrass"],
+      "Kiswahili": ["Manjano", "Tangawizi", "Lemongrass"],
+      "Kalenjin": ["Turmeric", "Tangawizi", "Lemongrass"],
+      "Kikuyu": ["Manjano", "Muthigira", "Lemongrass"],
+      "Kisii": ["Manjano", "Entangawizi", "Lemongrass"],
+      "Luo": ["Ododo manjano", "Tangawizi", "Lemongrass"]
+    },
+    "actions": ["Massage with warm herbal oil", "Do gentle stretching", "Use turmeric tea"],
+    "safety": "If pain is chronic, seek physiotherapy."
+  },
+
+  "Migraine": {
+    "keywords": ["headache", "light sensitivity", "nausea", "pulsing pain"],
+    "herbs": {
+      "English": ["Peppermint", "Ginger", "Lavender"],
+      "Kiswahili": ["Mint", "Tangawizi", "Lavender"],
+      "Kalenjin": ["Mint", "Tangawizi", "Lavender"],
+      "Kikuyu": ["Mint", "Muthigira", "Lavender"],
+      "Kisii": ["Mint", "Entangawizi", "Lavender"],
+      "Luo": ["Mint", "Tangawizi", "Lavender"]
+    },
+    "actions": ["Inhale peppermint oil", "Massage temples with lavender", "Rest in a dark room"],
+    "safety": "Seek doctor if migraines are frequent."
+  },
+
+  "Constipation": {
+    "keywords": ["no stool", "hard stool", "abdominal pain"],
+    "herbs": {
+      "English": ["Aloe vera", "Papaya", "Flaxseed"],
+      "Kiswahili": ["Mshubiri", "Papai", "Mbegu za flax"],
+      "Kalenjin": ["Aloe vera", "Papaya", "Flaxseed"],
+      "Kikuyu": ["Mshubiri", "Papai", "Flaxseed"],
+      "Kisii": ["Mshubiri", "Papai", "Flaxseed"],
+      "Luo": ["Aloe vera", "Papai", "Flaxseed"]
+    },
+    "actions": ["Drink plenty of water", "Eat papaya daily", "Take aloe juice"],
+    "safety": "Seek medical attention if constipation lasts more than 5 days."
+  },
+
+  "Cough": {
+    "keywords": ["dry cough", "wet cough", "chest congestion"],
+    "herbs": {
+      "English": ["Ginger", "Honey", "Lemon"],
+      "Kiswahili": ["Tangawizi", "Asali", "Ndimu"],
+      "Kalenjin": ["Tangawizi", "Asali", "Ndimu"],
+      "Kikuyu": ["Muthigira", "Asali", "Ndimu"],
+      "Kisii": ["Entangawizi", "Asali", "Ndimu"],
+      "Luo": ["Ododo tangawizi", "Asali", "Ndimu"]
+    },
+    "actions": ["Take ginger-honey mixture", "Drink lemon tea", "Avoid cold drinks"],
+    "safety": "Seek medical care if cough persists for over 2 weeks."
+  },
+
+  "Ear Infection": {
+    "keywords": ["ear pain", "hearing loss", "ear discharge"],
+    "herbs": {
+      "English": ["Garlic oil", "Basil", "Olive oil"],
+      "Kiswahili": ["Mafuta ya kitunguu saumu", "Basil", "Mafuta ya mzaituni"],
+      "Kalenjin": ["Garlic oil", "Basil", "Olive oil"],
+      "Kikuyu": ["Mafuta ya kitunguu saumu", "Basil", "Mafuta ya mzaituni"],
+      "Kisii": ["Mafuta ya kitunguu saumu", "Basil", "Mafuta ya mzaituni"],
+      "Luo": ["Garlic oil", "Basil", "Mafuta ya mzaituni"]
+    },
+    "actions": ["Apply warm garlic oil drops", "Keep ear dry", "Avoid loud noise"],
+    "safety": "If ear discharge persists, see ENT doctor."
+  },
+
+  "Fever": {
+    "keywords": ["high temperature", "sweating", "weakness", "chills"],
+    "herbs": {
+      "English": ["Neem", "Ginger", "Basil"],
+      "Kiswahili": ["Mwarobaini", "Tangawizi", "Basil"],
+      "Kalenjin": ["Mwarobaini", "Tangawizi", "Basil"],
+      "Kikuyu": ["Mwarobaini", "Muthigira", "Basil"],
+      "Kisii": ["Mwarubaini", "Entangawizi", "Basil"],
+      "Luo": ["Mwarobaini", "Tangawizi", "Basil"]
+    },
+    "actions": ["Drink neem tea", "Rest well", "Stay hydrated"],
+    "safety": "Seek medical care if fever is above 39°C or lasts more than 3 days."
+  },
+
+  "Menstrual Cramps": {
+    "keywords": ["period pain", "menstrual cramps", "abdominal pain"],
+    "herbs": {
+      "English": ["Ginger", "Cinnamon", "Basil"],
+      "Kiswahili": ["Tangawizi", "Mdalasini", "Basil"],
+      "Kalenjin": ["Tangawizi", "Mdalasini", "Basil"],
+      "Kikuyu": ["Muthigira", "Mdalasini", "Basil"],
+      "Kisii": ["Entangawizi", "Mdalasini", "Basil"],
+      "Luo": ["Tangawizi", "Mdalasini", "Basil"]
+    },
+    "actions": ["Drink ginger-cinnamon tea", "Massage lower abdomen", "Apply warm compress"],
+    "safety": "Seek medical care if bleeding is excessive."
+  },
+
+  "Allergies": {
+    "keywords": ["sneezing", "itchy eyes", "runny nose", "rashes"],
+    "herbs": {
+      "English": ["Turmeric", "Honey", "Peppermint"],
+      "Kiswahili": ["Manjano", "Asali", "Mint"],
+      "Kalenjin": ["Manjano", "Asali", "Mint"],
+      "Kikuyu": ["Manjano", "Asali", "Mint"],
+      "Kisii": ["Manjano", "Asali", "Mint"],
+      "Luo": ["Manjano", "Asali", "Mint"]
+    },
+    "actions": ["Take local honey daily", "Drink turmeric tea", "Avoid allergens"],
+    "safety": "Seek medical advice if breathing difficulty occurs."
+  },
+
+  "Dehydration": {
+    "keywords": ["dry mouth", "weakness", "headache", "dizziness"],
+    "herbs": {
+      "English": ["Coconut water", "Salt sugar water", "Lemon"],
+      "Kiswahili": ["Maji ya nazi", "Maji ya chumvi na sukari", "Ndimu"],
+      "Kalenjin": ["Maji ya nazi", "Maji ya chumvi na sukari", "Ndimu"],
+      "Kikuyu": ["Maji ya nazi", "Maji ya chumvi na sukari", "Ndimu"],
+      "Kisii": ["Maji ya nazi", "Maji ya chumvi na sukari", "Ndimu"],
+      "Luo": ["Maji ya nazi", "Maji ya chumvi na sukari", "Ndimu"]
+    },
+    "actions": ["Drink oral rehydration", "Rest in shade", "Avoid caffeine"],
+    "safety": "Seek medical help for severe dehydration."
+  }
+}
