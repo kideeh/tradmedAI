@@ -1,2 +1,2 @@
 streamlit
-pyarrow
+pyarrow==12.0.1
